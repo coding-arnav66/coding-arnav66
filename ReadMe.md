@@ -10,6 +10,7 @@
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Electronics](https://img.shields.io/badge/Electronics-0A192F?style=for-the-badge&logo=probot&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Roblox Luau](https://img.shields.io/badge/Roblox_Luau-00A2FF?style=for-the-badge&logo=roblox&logoColor=white)
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.shion.dev/api?username=coding-arnav66&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=coding-arnav66&theme=tokyonight&hide_border=false)<br/>
