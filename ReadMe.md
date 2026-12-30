@@ -16,8 +16,25 @@
 ![](https://streak-stats.demolab.com/?user=coding-arnav66&theme=tokyonight&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=coding-arnav66&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=coding-arnav66&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+## 📌 Featured Repositories
+
+<p align="center">
+  <a href="https://github.com/coding-arnav66/REPOSITORY_1">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=coding-arnav66&repo=REPOSITORY_1&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/coding-arnav66/REPOSITORY_2">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=coding-arnav66&repo=REPOSITORY_2&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/coding-arnav66/REPOSITORY_3">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=coding-arnav66&repo=REPOSITORY_3&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/coding-arnav66/REPOSITORY_4">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=coding-arnav66&repo=REPOSITORY_4&theme=tokyonight&hide_border=true" />
+  </a>
+</p>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
