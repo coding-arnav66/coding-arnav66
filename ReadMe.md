@@ -21,28 +21,24 @@
 
 <p align="center">
   <a href="https://github.com/coding-arnav66/Arnav-Python-Projects2">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=coding-arnav66&repo=Arnav-Python-Projects2&theme=tokyonight&hide_border=true" />
+    <img src="https://img.shields.io/badge/Arnav--Python--Projects2-3776AB?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://github.com/coding-arnav66/Arnav-Python-Projects">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=coding-arnav66&repo=Arnav-Python-Projects&theme=tokyonight&hide_border=true" />
+    <img src="https://img.shields.io/badge/Arnav--Python--Projects-3776AB?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/coding-arnav66/Lived-Here">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=coding-arnav66&repo=Lived-Here&theme=tokyonight&hide_border=true" />
+    <img src="https://img.shields.io/badge/Lived--Here-6C63FF?style=for-the-badge&logo=github&logoColor=white" />
   </a>
   <a href="https://github.com/coding-arnav66/Cursor-Chase">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=coding-arnav66&repo=Cursor-Chase&theme=tokyonight&hide_border=true" />
+    <img src="https://img.shields.io/badge/Cursor--Chase-00A98F?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
-
-<p align="center">
   <a href="https://github.com/coding-arnav66/GIFrunner">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=coding-arnav66&repo=GIFrunner&theme=tokyonight&hide_border=true" />
+    <img src="https://img.shields.io/badge/GIFrunner-E7352C?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
