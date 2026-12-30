@@ -43,10 +43,15 @@
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=coding-arnav66&limit=5&theme=dark&combine_all_yearly_contributions=true)
+## 🏅 My Achievements
 
----
-[![](https://komarev.com/ghpvc/?username=coding-arnav66&icon=10&color=9)](https://visitcount.itsvg.in)
+<p align="center">
+  <img src="https://img.shields.io/badge/30%2B-Open_Source_Projects-6C63FF?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/5%2B-Technology_Domains-3776AB?style=for-the-badge&logo=codefactor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Self--Taught-Developer-00A98F?style=for-the-badge&logo=opensourceinitiative&logoColor=white" />
+</p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+  <img src="https://img.shields.io/badge/Passion-Building_Things-orange?style=flat-square" />
+  <img src="https://img.shields.io/badge/Learning-Always-blueviolet?style=flat-square" />
+</p>
